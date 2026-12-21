@@ -3,7 +3,7 @@
 Release files for **Find & Play**, a personal iPhone app for movies, series, live TV and live sports. Search for a
 title, press **Play**, and the app finds a working stream from your own sources and plays it in its own player.
 
-This repository distributes signed interface bundles and IPA builds. [Download Find & Play 1.12.0](https://github.com/oabdelmaksoud/FindPlay-updates/releases/tag/v1.12.0).
+This repository distributes signed interface bundles and IPA builds. [Download Find & Play 1.13.0](https://github.com/oabdelmaksoud/FindPlay-updates/releases/tag/v1.13.0).
 
 <table>
   <tr>
@@ -35,6 +35,8 @@ This repository distributes signed interface bundles and IPA builds. [Download F
 
 ## Install
 
+**Private access is required.** Ask the person who invited you for a viewer code before installing or upgrading.
+
 1. Install [SideStore](https://sidestore.io) or [AltStore](https://altstore.io) on your iPhone (iOS 17 or later).
 2. Add this source:
 
@@ -43,7 +45,7 @@ This repository distributes signed interface bundles and IPA builds. [Download F
    ```
 
 3. Install **Find & Play** from the source.
-4. The catalog works automatically in 1.12.0. Open **Settings** to add your playback accounts or use your own TMDB key.
+4. Activate the app with your private viewer code, including when upgrading from 1.12.0. The catalog loads after activation. Open **Settings** to add your playback accounts or use your own TMDB key.
 
 ## How updates work
 
@@ -61,5 +63,5 @@ This repository distributes signed interface bundles and IPA builds. [Download F
   previous bundle automatically.
 * Interface bundles can't change native code: they contain only `engine.js`, `web/` and `migrations/`.
 * Public IPA builds are checked for personal settings, logins and watch history before publication.
-* Version 1.12.0 includes a shared, encrypted TMDB credential for direct catalog access. Anyone with the app can recover it.
+* Version 1.13.0 includes a shared, encrypted TMDB credential for direct catalog access. Anyone with the app can recover it.
 * Keys and logins you enter in the app stay in the iPhone's Keychain.

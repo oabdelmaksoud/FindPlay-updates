@@ -3,7 +3,7 @@
 Release files for **Find & Play**, a personal iPhone app for movies, series, live TV and live sports. Search for a
 title, press **Play**, and the app finds a working stream from your own sources and plays it in its own player.
 
-This repository distributes signed interface bundles and IPA builds. [Download Find & Play 1.14.0](https://github.com/oabdelmaksoud/FindPlay-updates/releases/tag/v1.14.0).
+This repository distributes signed interface bundles and IPA builds. [Download Find & Play 1.15.0](https://github.com/oabdelmaksoud/FindPlay-updates/releases/tag/v1.15.0).
 
 <table>
   <tr>
@@ -63,5 +63,5 @@ This repository distributes signed interface bundles and IPA builds. [Download F
   previous bundle automatically.
 * Interface bundles can't change native code: they contain only `engine.js`, `web/` and `migrations/`.
 * Public IPA builds are checked for personal settings, logins and watch history before publication.
-* Version 1.14.0 includes a shared, encrypted TMDB credential for direct catalog access. Anyone with the app can recover it.
+* Version 1.15.0 includes a shared, encrypted TMDB credential for direct catalog access. Anyone with the app can recover it.
 * Keys and logins you enter in the app stay in the iPhone's Keychain.

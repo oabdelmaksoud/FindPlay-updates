@@ -3,7 +3,7 @@
 Release files for **Find & Play**, a personal iPhone app for movies, series, live TV and live sports. Search for a
 title, press **Play**, and the app finds a working stream from your own sources and plays it in its own player.
 
-This repository distributes signed interface bundles and IPA builds. [Download Find & Play 1.16.0](https://github.com/oabdelmaksoud/FindPlay-updates/releases/tag/v1.16.0).
+This repository distributes signed interface bundles and IPA builds. [Download Find & Play 1.17.0](https://github.com/oabdelmaksoud/FindPlay-updates/releases/tag/v1.17.0).
 
 <table>
   <tr>
@@ -52,7 +52,11 @@ This repository distributes signed interface bundles and IPA builds. [Download F
 | Update | Release | How it arrives |
 | --- | --- | --- |
 | Interface and engine (most changes) | `bundle-<version>` (the *latest* release) | Downloaded in the background at launch and used from the next launch |
-| Whole app (native changes) | `app-<build>` | Through SideStore or AltStore, using the source above |
+| Whole app (native changes) | `v1.17.0` | Through SideStore or AltStore, using the source above |
+
+## Playback diagnostics
+
+When signed in, FindPlay reports source performance to the private admin dashboard. Reports include the source type, a short provider ID when available, the platform, startup time and playback outcome. The dashboard groups reports over seven days. Reports exclude titles, stream URLs and account identifiers. Turn on Private Mode to skip reporting.
 
 ## Security
 
@@ -63,5 +67,5 @@ This repository distributes signed interface bundles and IPA builds. [Download F
   previous bundle automatically.
 * Interface bundles can't change native code: they contain only `engine.js`, `web/` and `migrations/`.
 * Public IPA builds are checked for personal settings, logins and watch history before publication.
-* Version 1.16.0 includes a shared, encrypted TMDB credential for direct catalog access. Anyone with the app can recover it.
+* Version 1.17.0 includes a shared, encrypted TMDB credential for direct catalog access. Anyone with the app can recover it.
 * Keys and logins you enter in the app stay in the iPhone's Keychain.
